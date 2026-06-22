@@ -1,0 +1,9 @@
+# Copy this to ~/.config/gramps-cli/config.toml and fill in your details.
+# (Environment variables GRAMPS_HOST / GRAMPS_USER / GRAMPS_PASSWORD override these.)
+
+# Base URL of your Gramps Web instance.
+host = "https://gramps.example.com"
+
+# An account with edit rights on the tree.
+username = "your-account"
+password = "your-password"
